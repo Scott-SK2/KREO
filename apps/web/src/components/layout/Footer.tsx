@@ -4,7 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { Logo } from "@/components/ui/Logo";
 import { routes } from "@/lib/routes";
 
-/** Pied de page : mentions légales, contact et signature Genius Harmony. */
+/** Pied de page : mentions légales, contact et signature Nyotaera technologies. */
 export async function Footer() {
   const t = await getTranslations("footer");
   const tBrand = await getTranslations("brand");
