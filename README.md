@@ -2,7 +2,7 @@
 
 **Une idée, des talents, un projet.**
 
-KREO est une plateforme gratuite (web, puis iOS et Android) où les créateurs de toutes disciplines trouvent des projets, recrutent une équipe et gardent des crédits de collaboration confirmés. Elle démarre à Bruxelles, sans barrière de diplôme ni d'expérience. Produit indépendant développé par Genius Harmony.
+KREO est une plateforme gratuite (web, puis iOS et Android) où les créateurs de toutes disciplines trouvent des projets, recrutent une équipe et gardent des crédits de collaboration confirmés. Elle démarre à Bruxelles, sans barrière de diplôme ni d'expérience. Produit indépendant développé par Nyotaera technologies.
 
 Le cahier des charges de référence (V1.2) est dans [`docs/Cahier_des_charges_KREO_v1.2.pdf`](docs/Cahier_des_charges_KREO_v1.2.pdf). Le suivi des 38 fiches est dans [`docs/backlog.md`](docs/backlog.md), les décisions d'architecture dans [`docs/adr/`](docs/adr/).
 

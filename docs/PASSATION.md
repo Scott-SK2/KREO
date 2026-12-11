@@ -8,7 +8,7 @@ Dernière mise à jour : 11 décembre 2026. Code livré sur la branche `claude/s
 
 ## 1. Le produit en trois phrases
 
-**KREO** est une plateforme gratuite (web, puis iOS et Android) où les créateurs de toutes disciplines trouvent des projets, recrutent une équipe et gardent des **crédits de collaboration confirmés**. Elle démarre à **Bruxelles**, sans barrière de diplôme ni d'expérience. Produit indépendant développé par **Genius Harmony**, product owner : Scott.
+**KREO** est une plateforme gratuite (web, puis iOS et Android) où les créateurs de toutes disciplines trouvent des projets, recrutent une équipe et gardent des **crédits de collaboration confirmés**. Elle démarre à **Bruxelles**, sans barrière de diplôme ni d'expérience. Produit indépendant développé par **Nyotaera technologies**, product owner : Scott.
 
 - **Slogan** : « Une idée, des talents, un projet. »
 - **Phrase de soutien** : « Trouve ton équipe. Fais ton projet. Garde ton crédit. »
